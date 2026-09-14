@@ -1,0 +1,21 @@
+public class InsertionSort {
+    public static void main(String[] args) {
+        int[] numbers = {5, 3, 4, 1, 2};
+        for (int currentIndex = 1;
+             currentIndex < numbers.length;
+             currentIndex++) {
+            int currentValue = numbers[currentIndex];
+            int previousIndex = currentIndex - 1;
+            while (previousIndex >= 0 &&
+                   numbers[previousIndex] > currentValue) {
+                numbers[previousIndex + 1] = numbers[previousIndex];
+                previousIndex--;
+            }
+            numbers[previousIndex + 1] = currentValue;
+        }
+        System.out.println("Sorted array:");
+        for (int number : numbers) {
+            System.out.print(number + " ");
+        }
+    }
+}
