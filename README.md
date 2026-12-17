@@ -16,6 +16,7 @@ This repository documents my Java learning journey, covering Core Java concepts,
 - ⏳ Control Statements
 - ⏳ Loops
 - ⏳ Arrays
+- ⏳ Pattern
 - ⏳ Strings
 - ⏳ Methods
 - ⏳ Object-Oriented Programming (OOP)
@@ -41,13 +42,14 @@ JAVA
 ├── 04_Loops
 ├── 05_Arrays
 ├── 06_Strings
-├── 07_Methods
-├── 08_OOP
-├── 09_Collections
-├── 10_ExceptionHandling
-├── 11_FileHandling
-├── 12_Multithreading
-└── 13_DSA
+├── 07_Pattern
+├── 08_Methods
+├── 09_OOP
+├── 10_Collections
+├── 11_ExceptionHandling
+├── 12_FileHandling
+├── 13_Multithreading
+└── 14_DSA
 ```
 
 ---
